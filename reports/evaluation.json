@@ -1,0 +1,549 @@
+{
+  "sizes": {
+    "train": 5735,
+    "valid": 1887,
+    "test": 4453,
+    "stress": 1271
+  },
+  "bad_rate": {
+    "train": 0.1207,
+    "valid": 0.1108,
+    "test": 0.132,
+    "stress": 0.1503
+  },
+  "gbm_trees": {
+    "unconstrained": 159,
+    "monotone": 145
+  },
+  "blend_weights_boosting_transformer": [
+    0.89,
+    0.11
+  ],
+  "observed_bad_rate_stress": 0.15027537372147914,
+  "models": [
+    {
+      "model": "legacy score",
+      "auc": 0.6881,
+      "auc_low": 0.666,
+      "auc_high": 0.7129,
+      "ks": 0.2815,
+      "brier": 0.1084,
+      "ece": 0.0181,
+      "bad_rate_at_60pct_approval": 0.079,
+      "air_at_60pct": 0.8656,
+      "auc_stress": 0.6776,
+      "predicted_stress": 0.1153
+    },
+    {
+      "model": "scorecard",
+      "auc": 0.7626,
+      "auc_low": 0.7402,
+      "auc_high": 0.7831,
+      "ks": 0.4254,
+      "brier": 0.0991,
+      "ece": 0.02,
+      "bad_rate_at_60pct_approval": 0.0588,
+      "air_at_60pct": 0.8524,
+      "auc_stress": 0.7807,
+      "predicted_stress": 0.126
+    },
+    {
+      "model": "gradient boosting",
+      "auc": 0.7607,
+      "auc_low": 0.7386,
+      "auc_high": 0.782,
+      "ks": 0.4109,
+      "brier": 0.0966,
+      "ece": 0.0126,
+      "bad_rate_at_60pct_approval": 0.064,
+      "air_at_60pct": 0.8866,
+      "auc_stress": 0.7621,
+      "predicted_stress": 0.121
+    },
+    {
+      "model": "gradient boosting, monotone",
+      "auc": 0.767,
+      "auc_low": 0.745,
+      "auc_high": 0.7876,
+      "ks": 0.413,
+      "brier": 0.0954,
+      "ece": 0.014,
+      "bad_rate_at_60pct_approval": 0.0588,
+      "air_at_60pct": 0.8643,
+      "auc_stress": 0.7745,
+      "predicted_stress": 0.1237
+    },
+    {
+      "model": "transformer, supervised only",
+      "auc": 0.7362,
+      "auc_low": 0.7129,
+      "auc_high": 0.759,
+      "ks": 0.3714,
+      "brier": 0.1027,
+      "ece": 0.0097,
+      "bad_rate_at_60pct_approval": 0.0655,
+      "air_at_60pct": 0.8541,
+      "auc_stress": 0.7593,
+      "predicted_stress": 0.122
+    },
+    {
+      "model": "transformer, pretrained",
+      "auc": 0.7352,
+      "auc_low": 0.7128,
+      "auc_high": 0.7585,
+      "ks": 0.3548,
+      "brier": 0.1017,
+      "ece": 0.0125,
+      "bad_rate_at_60pct_approval": 0.0674,
+      "air_at_60pct": 0.8524,
+      "auc_stress": 0.7458,
+      "predicted_stress": 0.1238
+    },
+    {
+      "model": "blend: boosting + transformer",
+      "auc": 0.7669,
+      "auc_low": 0.7451,
+      "auc_high": 0.7877,
+      "ks": 0.4105,
+      "brier": 0.0956,
+      "ece": 0.0111,
+      "bad_rate_at_60pct_approval": 0.0573,
+      "air_at_60pct": 0.8694,
+      "auc_stress": 0.7758,
+      "predicted_stress": 0.1235
+    }
+  ],
+  "challenger_vs_champion": {
+    "diff": 0.07886448240356947,
+    "low": 0.058199344231365885,
+    "high": 0.10408282981650979,
+    "share_positive": 1.0
+  },
+  "monotone_cost": {
+    "diff": 0.006346859571771835,
+    "low": 0.002264819547724273,
+    "high": 0.010536228108762442,
+    "share_positive": 0.998
+  },
+  "transformer_vs_boosting": {
+    "diff": -0.03182450211650012,
+    "low": -0.04612974493791983,
+    "high": -0.017236536360453986,
+    "share_positive": 0.0
+  },
+  "blend_vs_boosting": {
+    "diff": -7.744365534068098e-05,
+    "low": -0.0016267288416105252,
+    "high": 0.0014843825322205736,
+    "share_positive": 0.42
+  },
+  "pretraining_gain": {
+    "diff": -0.0010010472494302869,
+    "low": -0.008938322581726152,
+    "high": 0.0076285404469924765,
+    "share_positive": 0.394
+  },
+  "by_month": [
+    {
+      "month": "2026-04",
+      "loans": 940,
+      "bad_rate": 0.1149,
+      "legacy score": 0.6552,
+      "gradient boosting, monotone": 0.7335,
+      "transformer, pretrained": 0.7262,
+      "predicted_gradient boosting, monotone": 0.1103,
+      "score_psi_vs_train": 0.0186
+    },
+    {
+      "month": "2026-05",
+      "loans": 947,
+      "bad_rate": 0.1067,
+      "legacy score": 0.6289,
+      "gradient boosting, monotone": 0.7848,
+      "transformer, pretrained": 0.7507,
+      "predicted_gradient boosting, monotone": 0.1113,
+      "score_psi_vs_train": 0.0121
+    },
+    {
+      "month": "2026-06",
+      "loans": 993,
+      "bad_rate": 0.1339,
+      "legacy score": 0.6938,
+      "gradient boosting, monotone": 0.7736,
+      "transformer, pretrained": 0.7265,
+      "predicted_gradient boosting, monotone": 0.1213,
+      "score_psi_vs_train": 0.0071
+    },
+    {
+      "month": "2026-07",
+      "loans": 1079,
+      "bad_rate": 0.1409,
+      "legacy score": 0.7076,
+      "gradient boosting, monotone": 0.7476,
+      "transformer, pretrained": 0.7221,
+      "predicted_gradient boosting, monotone": 0.1326,
+      "score_psi_vs_train": 0.0065
+    },
+    {
+      "month": "2026-08",
+      "loans": 1167,
+      "bad_rate": 0.138,
+      "legacy score": 0.6912,
+      "gradient boosting, monotone": 0.7988,
+      "transformer, pretrained": 0.7536,
+      "predicted_gradient boosting, monotone": 0.1271,
+      "score_psi_vs_train": 0.0042
+    },
+    {
+      "month": "2026-09",
+      "loans": 1214,
+      "bad_rate": 0.117,
+      "legacy score": 0.6573,
+      "gradient boosting, monotone": 0.7436,
+      "transformer, pretrained": 0.7347,
+      "predicted_gradient boosting, monotone": 0.1192,
+      "score_psi_vs_train": 0.0042
+    },
+    {
+      "month": "2026-10",
+      "loans": 1167,
+      "bad_rate": 0.1508,
+      "legacy score": 0.6834,
+      "gradient boosting, monotone": 0.7731,
+      "transformer, pretrained": 0.7474,
+      "predicted_gradient boosting, monotone": 0.1239,
+      "score_psi_vs_train": 0.0168
+    }
+  ],
+  "segments": [
+    {
+      "segment": "all test loans",
+      "loans": 4453,
+      "bad_rate": 0.132,
+      "auc_champion": 0.6881,
+      "auc_challenger": 0.767,
+      "gain": 0.0789,
+      "gain_low": 0.0585,
+      "gain_high": 0.1021,
+      "transformer_minus_boosting": -0.0318,
+      "tmb_low": -0.0454,
+      "tmb_high": -0.0167
+    },
+    {
+      "segment": "bank history under 45 days",
+      "loans": 656,
+      "bad_rate": 0.0899,
+      "auc_champion": 0.6554,
+      "auc_challenger": 0.6881,
+      "gain": 0.0327,
+      "gain_low": -0.0351,
+      "gain_high": 0.1034,
+      "transformer_minus_boosting": -0.0197,
+      "tmb_low": -0.0653,
+      "tmb_high": 0.029
+    },
+    {
+      "segment": "bank history 45 days or more",
+      "loans": 3797,
+      "bad_rate": 0.1393,
+      "auc_champion": 0.6894,
+      "auc_challenger": 0.7755,
+      "gain": 0.086,
+      "gain_low": 0.0637,
+      "gain_high": 0.1107,
+      "transformer_minus_boosting": -0.0326,
+      "tmb_low": -0.0465,
+      "tmb_high": -0.0194
+    },
+    {
+      "segment": "mostly irregular income",
+      "loans": 1348,
+      "bad_rate": 0.1773,
+      "auc_champion": 0.6755,
+      "auc_challenger": 0.7548,
+      "gain": 0.0794,
+      "gain_low": 0.0479,
+      "gain_high": 0.1152,
+      "transformer_minus_boosting": -0.0123,
+      "tmb_low": -0.0297,
+      "tmb_high": 0.0027
+    },
+    {
+      "segment": "mostly regular income",
+      "loans": 3105,
+      "bad_rate": 0.1124,
+      "auc_champion": 0.6885,
+      "auc_challenger": 0.7638,
+      "gain": 0.0753,
+      "gain_low": 0.0459,
+      "gain_high": 0.1039,
+      "transformer_minus_boosting": -0.0395,
+      "tmb_low": -0.0616,
+      "tmb_high": -0.0157
+    },
+    {
+      "segment": "amount under $150",
+      "loans": 1824,
+      "bad_rate": 0.1195,
+      "auc_champion": 0.6987,
+      "auc_challenger": 0.77,
+      "gain": 0.0713,
+      "gain_low": 0.033,
+      "gain_high": 0.1062,
+      "transformer_minus_boosting": -0.0395,
+      "tmb_low": -0.064,
+      "tmb_high": -0.0191
+    },
+    {
+      "segment": "amount $300 or more",
+      "loans": 641,
+      "bad_rate": 0.1607,
+      "auc_champion": 0.6926,
+      "auc_challenger": 0.7544,
+      "gain": 0.0618,
+      "gain_low": 0.0156,
+      "gain_high": 0.1105,
+      "transformer_minus_boosting": -0.0067,
+      "tmb_low": -0.0442,
+      "tmb_high": 0.0323
+    },
+    {
+      "segment": "paid acquisition channel",
+      "loans": 1420,
+      "bad_rate": 0.1359,
+      "auc_champion": 0.6596,
+      "auc_challenger": 0.748,
+      "gain": 0.0884,
+      "gain_low": 0.0551,
+      "gain_high": 0.1265,
+      "transformer_minus_boosting": -0.0232,
+      "tmb_low": -0.0448,
+      "tmb_high": 0.0004
+    },
+    {
+      "segment": "legacy score 80 or higher",
+      "loans": 2426,
+      "bad_rate": 0.0758,
+      "auc_champion": 0.5842,
+      "auc_challenger": 0.6917,
+      "gain": 0.1075,
+      "gain_low": 0.0591,
+      "gain_high": 0.1604,
+      "transformer_minus_boosting": -0.0065,
+      "tmb_low": -0.0365,
+      "tmb_high": 0.0235
+    },
+    {
+      "segment": "legacy score under 70",
+      "loans": 718,
+      "bad_rate": 0.2994,
+      "auc_champion": 0.6006,
+      "auc_challenger": 0.7787,
+      "gain": 0.1781,
+      "gain_low": 0.1294,
+      "gain_high": 0.2271,
+      "transformer_minus_boosting": -0.0769,
+      "tmb_low": -0.1029,
+      "tmb_high": -0.05
+    }
+  ],
+  "swap_set": [
+    {
+      "segment": "approved by both",
+      "loans": 2027,
+      "bad_rate": 0.0538
+    },
+    {
+      "segment": "swap in",
+      "loans": 645,
+      "bad_rate": 0.0744
+    },
+    {
+      "segment": "swap out",
+      "loans": 645,
+      "bad_rate": 0.1581
+    },
+    {
+      "segment": "declined by both",
+      "loans": 1136,
+      "bad_rate": 0.2896
+    }
+  ],
+  "new_score_bands": [
+    {
+      "band": "[0, 60)",
+      "loans": 331,
+      "bads": 176.0,
+      "dollars": 78075.0,
+      "bad_rate": 0.5317,
+      "bad_rate_dollars": 0.5008,
+      "ci_low": 0.478,
+      "ci_high": 0.5855,
+      "out_of_order": false
+    },
+    {
+      "band": "[70, 80)",
+      "loans": 308,
+      "bads": 100.0,
+      "dollars": 66675.0,
+      "bad_rate": 0.3247,
+      "bad_rate_dollars": 0.2932,
+      "ci_low": 0.2724,
+      "ci_high": 0.377,
+      "out_of_order": false
+    },
+    {
+      "band": "[80, 85)",
+      "loans": 260,
+      "bads": 46.0,
+      "dollars": 57925.0,
+      "bad_rate": 0.1769,
+      "bad_rate_dollars": 0.177,
+      "ci_low": 0.1305,
+      "ci_high": 0.2233,
+      "out_of_order": false
+    },
+    {
+      "band": "[85, 90)",
+      "loans": 837,
+      "bads": 104.0,
+      "dollars": 168125.0,
+      "bad_rate": 0.1243,
+      "bad_rate_dollars": 0.1152,
+      "ci_low": 0.1019,
+      "ci_high": 0.1466,
+      "out_of_order": false
+    },
+    {
+      "band": "[90, 95)",
+      "loans": 466,
+      "bads": 39.0,
+      "dollars": 88200.0,
+      "bad_rate": 0.0837,
+      "bad_rate_dollars": 0.0737,
+      "ci_low": 0.0585,
+      "ci_high": 0.1088,
+      "out_of_order": false
+    },
+    {
+      "band": "[95, 100)",
+      "loans": 2251,
+      "bads": 123.0,
+      "dollars": 348425.0,
+      "bad_rate": 0.0546,
+      "bad_rate_dollars": 0.0565,
+      "ci_low": 0.0453,
+      "ci_high": 0.064,
+      "out_of_order": false
+    }
+  ],
+  "legacy_score_bands": [
+    {
+      "band": "[0, 60)",
+      "loans": 266,
+      "bads": 110.0,
+      "dollars": 43450.0,
+      "bad_rate": 0.4135,
+      "bad_rate_dollars": 0.4597,
+      "ci_low": 0.3544,
+      "ci_high": 0.4727,
+      "out_of_order": false
+    },
+    {
+      "band": "[60, 70)",
+      "loans": 452,
+      "bads": 105.0,
+      "dollars": 80325.0,
+      "bad_rate": 0.2323,
+      "bad_rate_dollars": 0.2857,
+      "ci_low": 0.1934,
+      "ci_high": 0.2712,
+      "out_of_order": false
+    },
+    {
+      "band": "[70, 80)",
+      "loans": 1309,
+      "bads": 189.0,
+      "dollars": 238750.0,
+      "bad_rate": 0.1444,
+      "bad_rate_dollars": 0.1426,
+      "ci_low": 0.1253,
+      "ci_high": 0.1634,
+      "out_of_order": false
+    },
+    {
+      "band": "[80, 85)",
+      "loans": 1127,
+      "bads": 110.0,
+      "dollars": 204375.0,
+      "bad_rate": 0.0976,
+      "bad_rate_dollars": 0.1113,
+      "ci_low": 0.0803,
+      "ci_high": 0.1149,
+      "out_of_order": false
+    },
+    {
+      "band": "[85, 90)",
+      "loans": 1018,
+      "bads": 54.0,
+      "dollars": 188100.0,
+      "bad_rate": 0.053,
+      "bad_rate_dollars": 0.0552,
+      "ci_low": 0.0393,
+      "ci_high": 0.0668,
+      "out_of_order": false
+    },
+    {
+      "band": "[90, 95)",
+      "loans": 275,
+      "bads": 19.0,
+      "dollars": 51700.0,
+      "bad_rate": 0.0691,
+      "bad_rate_dollars": 0.0822,
+      "ci_low": 0.0391,
+      "ci_high": 0.0991,
+      "out_of_order": true
+    },
+    {
+      "band": "[95, 100)",
+      "loans": 6,
+      "bads": 1.0,
+      "dollars": 725.0,
+      "bad_rate": 0.1667,
+      "bad_rate_dollars": 0.1724,
+      "ci_low": 0.0,
+      "ci_high": 0.4649,
+      "out_of_order": true
+    }
+  ],
+  "scorecard_inputs_kept": [
+    "cushion_after_loan",
+    "amount_to_income",
+    "days_negative_30d",
+    "overdraft_fees_30d",
+    "advance_apps_60d",
+    "obligations_to_income",
+    "weekly_income_cv",
+    "due_days_after_payday",
+    "balance_trend",
+    "avg_balance_90d",
+    "history_days"
+  ],
+  "scorecard_inputs_dropped_for_sign": [
+    "est_monthly_income"
+  ],
+  "scorecard_iv": {
+    "cushion_after_loan": 0.611,
+    "days_negative_30d": 0.374,
+    "overdraft_fees_30d": 0.361,
+    "avg_balance_90d": 0.321,
+    "advance_apps_60d": 0.167,
+    "amount_to_income": 0.158,
+    "obligations_to_income": 0.143,
+    "due_days_after_payday": 0.134,
+    "balance_trend": 0.101,
+    "weekly_income_cv": 0.083,
+    "est_monthly_income": 0.051,
+    "history_days": 0.004
+  }
+}

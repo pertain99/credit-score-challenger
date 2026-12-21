@@ -1,0 +1,15 @@
+{
+  "supervised only": {
+    "valid_auc": 0.7332863798894788,
+    "test_auc": 0.7361855479578636,
+    "seconds": 209.33639454841614
+  },
+  "pretrained on all requests, then supervised": {
+    "valid_auc": 0.7382963313582472,
+    "test_auc": 0.7351845007084333,
+    "seconds": 476.88144183158875,
+    "pretraining_requests": 10380,
+    "labelled_training_loans": 5735
+  },
+  "parameters": 51910
+}

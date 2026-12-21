@@ -1,0 +1,171 @@
+{
+  "unconstrained": {
+    "contradictory_reason_rate": {
+      "est_monthly_income": 0.004488330341113106,
+      "avg_balance_14d": 0.0026929982046678637,
+      "cushion_after_loan": 0.0,
+      "days_negative_30d": 0.0,
+      "advance_apps_60d": 0.0
+    },
+    "reason_frequency": {
+      "pay_timing": 0.498,
+      "large_payment": 0.371,
+      "thin_history": 0.324,
+      "amount_high": 0.298,
+      "balance_low": 0.294,
+      "income_unsteady": 0.288,
+      "obligations": 0.281,
+      "balance_falling": 0.27,
+      "income_low": 0.269,
+      "advances": 0.224,
+      "overdrawn": 0.212,
+      "betting": 0.048
+    }
+  },
+  "monotone": {
+    "contradictory_reason_rate": {
+      "est_monthly_income": 0.0,
+      "avg_balance_14d": 0.0,
+      "cushion_after_loan": 0.0,
+      "days_negative_30d": 0.0,
+      "advance_apps_60d": 0.0
+    },
+    "reason_frequency": {
+      "pay_timing": 0.502,
+      "large_payment": 0.401,
+      "thin_history": 0.359,
+      "balance_falling": 0.333,
+      "amount_high": 0.306,
+      "balance_low": 0.297,
+      "income_low": 0.291,
+      "income_unsteady": 0.252,
+      "advances": 0.225,
+      "overdrawn": 0.225,
+      "obligations": 0.22,
+      "betting": 0.049
+    }
+  },
+  "pay_timing_reason_with_no_payday_found": {
+    "applicants": 1327,
+    "share_of_test": 0.29800134740624296
+  },
+  "examples": [
+    {
+      "request_id": "R021541",
+      "score": 29,
+      "amount": 125.0,
+      "reasons": [
+        {
+          "family": "balance_low",
+          "contribution": 2.0112955361458855,
+          "member_reason": "Your recent account balance is low compared with the amount requested",
+          "lender_note": "Low balance vs amount",
+          "lead_input": "cushion_after_loan",
+          "lead_value": -1017.05
+        },
+        {
+          "family": "income_unsteady",
+          "contribution": 0.46157234215983245,
+          "member_reason": "Your income deposits are irregular or have recently dropped",
+          "lender_note": "Unsteady income",
+          "lead_input": "weekly_income_cv",
+          "lead_value": 1.41
+        },
+        {
+          "family": "overdrawn",
+          "contribution": 0.402325284539332,
+          "member_reason": "Your account was overdrawn or charged overdraft fees recently",
+          "lender_note": "Recent overdrafts",
+          "lead_input": "overdraft_fees_90d",
+          "lead_value": 9.0
+        },
+        {
+          "family": "pay_timing",
+          "contribution": 0.2696590194783684,
+          "member_reason": "We could not identify a regular payday in your account",
+          "lender_note": "No regular payday found",
+          "lead_input": "due_days_after_payday",
+          "lead_value": null
+        }
+      ]
+    },
+    {
+      "request_id": "R014457",
+      "score": 43,
+      "amount": 500.0,
+      "reasons": [
+        {
+          "family": "balance_low",
+          "contribution": 1.5893015017056515,
+          "member_reason": "Your recent account balance is low compared with the amount requested",
+          "lender_note": "Low balance vs amount",
+          "lead_input": "cushion_after_loan",
+          "lead_value": -535.46
+        },
+        {
+          "family": "amount_high",
+          "contribution": 0.6858307976256424,
+          "member_reason": "The amount requested is high compared with your monthly income",
+          "lender_note": "High amount vs income",
+          "lead_input": "amount",
+          "lead_value": 500.0
+        },
+        {
+          "family": "betting",
+          "contribution": 0.24997719258402343,
+          "member_reason": "A notable share of your spending goes to betting",
+          "lender_note": "Betting spend",
+          "lead_input": "gambling_share_90d",
+          "lead_value": 0.06
+        },
+        {
+          "family": "overdrawn",
+          "contribution": 0.1864194674518792,
+          "member_reason": "Your account was overdrawn or charged overdraft fees recently",
+          "lender_note": "Recent overdrafts",
+          "lead_input": "overdraft_fees_90d",
+          "lead_value": 7.0
+        }
+      ]
+    },
+    {
+      "request_id": "R018893",
+      "score": 57,
+      "amount": 450.0,
+      "reasons": [
+        {
+          "family": "balance_low",
+          "contribution": 1.3223333188852158,
+          "member_reason": "Your recent account balance is low compared with the amount requested",
+          "lender_note": "Low balance vs amount",
+          "lead_input": "cushion_after_loan",
+          "lead_value": -305.89
+        },
+        {
+          "family": "amount_high",
+          "contribution": 0.5934492688420858,
+          "member_reason": "The amount requested is high compared with your monthly income",
+          "lender_note": "High amount vs income",
+          "lead_input": "amount",
+          "lead_value": 450.0
+        },
+        {
+          "family": "overdrawn",
+          "contribution": 0.2563064219338294,
+          "member_reason": "Your account was overdrawn or charged overdraft fees recently",
+          "lender_note": "Recent overdrafts",
+          "lead_input": "overdraft_fees_90d",
+          "lead_value": 7.5
+        },
+        {
+          "family": "pay_timing",
+          "contribution": 0.19967400082488843,
+          "member_reason": "We could not identify a regular payday in your account",
+          "lender_note": "No regular payday found",
+          "lead_input": "due_days_after_payday",
+          "lead_value": null
+        }
+      ]
+    }
+  ]
+}

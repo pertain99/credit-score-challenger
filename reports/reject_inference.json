@@ -1,0 +1,90 @@
+{
+  "methods": [
+    {
+      "method": "funded loans only",
+      "auc_funded": 0.7607,
+      "auc_all_applicants": 0.8173,
+      "auc_unfunded": 0.818,
+      "predicted_bad_unfunded": 0.2473,
+      "true_bad_unfunded": 0.3017,
+      "true_bad_rate_if_top_60pct_of_all_funded": 0.0726
+    },
+    {
+      "method": "reweighted by 1 / P(funded)",
+      "auc_funded": 0.76,
+      "auc_all_applicants": 0.818,
+      "auc_unfunded": 0.8189,
+      "predicted_bad_unfunded": 0.2338,
+      "true_bad_unfunded": 0.3017,
+      "true_bad_rate_if_top_60pct_of_all_funded": 0.075
+    },
+    {
+      "method": "fuzzy augmentation",
+      "auc_funded": 0.7631,
+      "auc_all_applicants": 0.8208,
+      "auc_unfunded": 0.8229,
+      "predicted_bad_unfunded": 0.2394,
+      "true_bad_unfunded": 0.3017,
+      "true_bad_rate_if_top_60pct_of_all_funded": 0.0744
+    },
+    {
+      "method": "fuzzy augmentation, odds x2 for declined",
+      "auc_funded": 0.7658,
+      "auc_all_applicants": 0.8221,
+      "auc_unfunded": 0.8244,
+      "predicted_bad_unfunded": 0.3219,
+      "true_bad_unfunded": 0.3017,
+      "true_bad_rate_if_top_60pct_of_all_funded": 0.0736
+    },
+    {
+      "method": "5% of declines funded at random",
+      "auc_funded": 0.7577,
+      "auc_all_applicants": 0.8125,
+      "auc_unfunded": 0.8105,
+      "predicted_bad_unfunded": 0.3016,
+      "true_bad_unfunded": 0.3017,
+      "true_bad_rate_if_top_60pct_of_all_funded": 0.0759
+    },
+    {
+      "method": "oracle: every outcome known",
+      "auc_funded": 0.7737,
+      "auc_all_applicants": 0.8264,
+      "auc_unfunded": 0.8275,
+      "predicted_bad_unfunded": 0.2875,
+      "true_bad_unfunded": 0.3017,
+      "true_bad_rate_if_top_60pct_of_all_funded": 0.0713
+    }
+  ],
+  "unfunded_share_train": 0.447495183044316,
+  "explored_loans": 232,
+  "explored_bad_rate": 0.34051724137931033,
+  "funded_bad_rate_train": 0.12066259808195293,
+  "propensity_auc": 0.77293819580718,
+  "bad_rate_by_legacy_band": [
+    {
+      "band": "(0, 60]",
+      "false": 0.501,
+      "true": 0.385
+    },
+    {
+      "band": "(60, 70]",
+      "false": 0.237,
+      "true": 0.221
+    },
+    {
+      "band": "(70, 80]",
+      "false": 0.14,
+      "true": 0.143
+    },
+    {
+      "band": "(80, 90]",
+      "false": 0.092,
+      "true": 0.069
+    },
+    {
+      "band": "(90, 100]",
+      "false": 0.125,
+      "true": 0.082
+    }
+  ]
+}

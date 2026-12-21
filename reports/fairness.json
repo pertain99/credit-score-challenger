@@ -1,0 +1,401 @@
+{
+  "group_share_B": 0.3000826773068766,
+  "bad_rate_by_group": {
+    "A": 0.11834690043832186,
+    "B": 0.16679904686258937
+  },
+  "air_curve": {
+    "legacy score": [
+      {
+        "approval_rate": 0.3,
+        "air": 0.7157,
+        "approved_A": 0.3707,
+        "approved_B": 0.2653
+      },
+      {
+        "approval_rate": 0.35,
+        "air": 0.7887,
+        "approved_A": 0.423,
+        "approved_B": 0.3336
+      },
+      {
+        "approval_rate": 0.4,
+        "air": 0.8021,
+        "approved_A": 0.4743,
+        "approved_B": 0.3805
+      },
+      {
+        "approval_rate": 0.45,
+        "air": 0.8056,
+        "approved_A": 0.5225,
+        "approved_B": 0.421
+      },
+      {
+        "approval_rate": 0.5,
+        "air": 0.8281,
+        "approved_A": 0.5726,
+        "approved_B": 0.4742
+      },
+      {
+        "approval_rate": 0.55,
+        "air": 0.8469,
+        "approved_A": 0.6133,
+        "approved_B": 0.5195
+      },
+      {
+        "approval_rate": 0.6,
+        "air": 0.8656,
+        "approved_A": 0.6487,
+        "approved_B": 0.5616
+      },
+      {
+        "approval_rate": 0.65,
+        "air": 0.87,
+        "approved_A": 0.6838,
+        "approved_B": 0.5949
+      },
+      {
+        "approval_rate": 0.7,
+        "air": 0.8987,
+        "approved_A": 0.7379,
+        "approved_B": 0.6632
+      },
+      {
+        "approval_rate": 0.75,
+        "air": 0.9086,
+        "approved_A": 0.7902,
+        "approved_B": 0.718
+      },
+      {
+        "approval_rate": 0.8,
+        "air": 0.924,
+        "approved_A": 0.8347,
+        "approved_B": 0.7712
+      },
+      {
+        "approval_rate": 0.85,
+        "air": 0.9433,
+        "approved_A": 0.8707,
+        "approved_B": 0.8213
+      },
+      {
+        "approval_rate": 0.9,
+        "air": 0.9646,
+        "approved_A": 0.9148,
+        "approved_B": 0.8824
+      }
+    ],
+    "3-input baseline": [
+      {
+        "approval_rate": 0.3,
+        "air": 0.931,
+        "approved_A": 0.3071,
+        "approved_B": 0.2859
+      },
+      {
+        "approval_rate": 0.35,
+        "air": 0.9138,
+        "approved_A": 0.3651,
+        "approved_B": 0.3336
+      },
+      {
+        "approval_rate": 0.4,
+        "air": 0.9099,
+        "approved_A": 0.412,
+        "approved_B": 0.3749
+      },
+      {
+        "approval_rate": 0.45,
+        "air": 0.9553,
+        "approved_A": 0.4806,
+        "approved_B": 0.4591
+      },
+      {
+        "approval_rate": 0.5,
+        "air": 0.9564,
+        "approved_A": 0.5091,
+        "approved_B": 0.4869
+      },
+      {
+        "approval_rate": 0.55,
+        "air": 0.9642,
+        "approved_A": 0.556,
+        "approved_B": 0.5361
+      },
+      {
+        "approval_rate": 0.6,
+        "air": 0.9689,
+        "approved_A": 0.6058,
+        "approved_B": 0.587
+      },
+      {
+        "approval_rate": 0.65,
+        "air": 0.9888,
+        "approved_A": 0.6547,
+        "approved_B": 0.6473
+      },
+      {
+        "approval_rate": 0.7,
+        "air": 0.9751,
+        "approved_A": 0.7054,
+        "approved_B": 0.6878
+      },
+      {
+        "approval_rate": 0.75,
+        "air": 0.9663,
+        "approved_A": 0.757,
+        "approved_B": 0.7315
+      },
+      {
+        "approval_rate": 0.8,
+        "air": 0.9553,
+        "approved_A": 0.8115,
+        "approved_B": 0.7752
+      },
+      {
+        "approval_rate": 0.85,
+        "air": 0.9778,
+        "approved_A": 0.8594,
+        "approved_B": 0.8403
+      },
+      {
+        "approval_rate": 0.9,
+        "air": 1.0012,
+        "approved_A": 0.9108,
+        "approved_B": 0.9118
+      }
+    ],
+    "challenger": [
+      {
+        "approval_rate": 0.3,
+        "air": 0.7537,
+        "approved_A": 0.3225,
+        "approved_B": 0.2431
+      },
+      {
+        "approval_rate": 0.35,
+        "air": 0.7645,
+        "approved_A": 0.3751,
+        "approved_B": 0.2867
+      },
+      {
+        "approval_rate": 0.4,
+        "air": 0.7756,
+        "approved_A": 0.4271,
+        "approved_B": 0.3312
+      },
+      {
+        "approval_rate": 0.45,
+        "air": 0.7947,
+        "approved_A": 0.4778,
+        "approved_B": 0.3797
+      },
+      {
+        "approval_rate": 0.5,
+        "air": 0.8305,
+        "approved_A": 0.525,
+        "approved_B": 0.4361
+      },
+      {
+        "approval_rate": 0.55,
+        "air": 0.8452,
+        "approved_A": 0.5751,
+        "approved_B": 0.4861
+      },
+      {
+        "approval_rate": 0.6,
+        "air": 0.8643,
+        "approved_A": 0.624,
+        "approved_B": 0.5393
+      },
+      {
+        "approval_rate": 0.65,
+        "air": 0.8779,
+        "approved_A": 0.6731,
+        "approved_B": 0.5909
+      },
+      {
+        "approval_rate": 0.7,
+        "air": 0.8907,
+        "approved_A": 0.7223,
+        "approved_B": 0.6434
+      },
+      {
+        "approval_rate": 0.75,
+        "air": 0.9121,
+        "approved_A": 0.7689,
+        "approved_B": 0.7014
+      },
+      {
+        "approval_rate": 0.8,
+        "air": 0.9347,
+        "approved_A": 0.815,
+        "approved_B": 0.7617
+      },
+      {
+        "approval_rate": 0.85,
+        "air": 0.9447,
+        "approved_A": 0.8635,
+        "approved_B": 0.8157
+      },
+      {
+        "approval_rate": 0.9,
+        "air": 0.966,
+        "approved_A": 0.9086,
+        "approved_B": 0.8777
+      }
+    ]
+  },
+  "proxy_strength": [
+    {
+      "input": "southside_market_share",
+      "auc_predicting_group": 0.7896,
+      "smd": 1.0704
+    },
+    {
+      "input": "est_monthly_income",
+      "auc_predicting_group": 0.6138,
+      "smd": -0.3786
+    },
+    {
+      "input": "deposits_90d",
+      "auc_predicting_group": 0.6041,
+      "smd": -0.3623
+    },
+    {
+      "input": "weekly_income_cv",
+      "auc_predicting_group": 0.599,
+      "smd": -0.1912
+    },
+    {
+      "input": "income_periodic_share",
+      "auc_predicting_group": 0.5956,
+      "smd": -0.4
+    },
+    {
+      "input": "txn_count_90d",
+      "auc_predicting_group": 0.5943,
+      "smd": 0.3635
+    },
+    {
+      "input": "income_confidence",
+      "auc_predicting_group": 0.5899,
+      "smd": -0.3371
+    },
+    {
+      "input": "due_days_after_payday",
+      "auc_predicting_group": 0.5887,
+      "smd": -0.007
+    },
+    {
+      "input": "irregular_income_trend",
+      "auc_predicting_group": 0.5842,
+      "smd": 0.037
+    },
+    {
+      "input": "days_since_income",
+      "auc_predicting_group": 0.5711,
+      "smd": -0.1783
+    }
+  ],
+  "proxy_input_test": {
+    "auc_without": 0.7606621432531616,
+    "auc_with": 0.7648782022511462,
+    "auc_gain": {
+      "diff": 0.004216058997984606,
+      "low": -0.0033065868359559354,
+      "high": 0.01018608013580484,
+      "share_positive": 0.89
+    },
+    "air_without": 0.8866456462961626,
+    "air_with": 0.8609044453866994
+  },
+  "calibration_by_group": [
+    {
+      "band": "safest",
+      "group": "A",
+      "loans": 688,
+      "predicted": 0.027,
+      "observed": 0.0291
+    },
+    {
+      "band": "safest",
+      "group": "B",
+      "loans": 203,
+      "predicted": 0.0273,
+      "observed": 0.0493
+    },
+    {
+      "band": "2",
+      "group": "A",
+      "loans": 676,
+      "predicted": 0.0465,
+      "observed": 0.0636
+    },
+    {
+      "band": "2",
+      "group": "B",
+      "loans": 214,
+      "predicted": 0.0468,
+      "observed": 0.0794
+    },
+    {
+      "band": "3",
+      "group": "A",
+      "loans": 629,
+      "predicted": 0.0727,
+      "observed": 0.0795
+    },
+    {
+      "band": "3",
+      "group": "B",
+      "loans": 262,
+      "predicted": 0.0731,
+      "observed": 0.0649
+    },
+    {
+      "band": "4",
+      "group": "A",
+      "loans": 610,
+      "predicted": 0.1242,
+      "observed": 0.1213
+    },
+    {
+      "band": "4",
+      "group": "B",
+      "loans": 280,
+      "predicted": 0.1252,
+      "observed": 0.1321
+    },
+    {
+      "band": "riskiest",
+      "group": "A",
+      "loans": 591,
+      "predicted": 0.3235,
+      "observed": 0.3232
+    },
+    {
+      "band": "riskiest",
+      "group": "B",
+      "loans": 300,
+      "predicted": 0.3397,
+      "observed": 0.43
+    }
+  ],
+  "lda_path": [
+    {
+      "dropped": "(none)",
+      "n_inputs": 33,
+      "auc": 0.767,
+      "air": 0.8643,
+      "bad_rate_approved": 0.0588
+    },
+    {
+      "dropped": "deposits_90d",
+      "n_inputs": 32,
+      "auc": 0.7659,
+      "air": 0.8849,
+      "bad_rate_approved": 0.0591
+    }
+  ]
+}
